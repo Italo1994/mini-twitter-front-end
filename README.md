@@ -42,5 +42,5 @@ npm run dev
 
 ### 💡 Observações
 
-* Certifique-se de que a API esteja rodando em `http://localhost:3000`
+* Certifique-se de que a API esteja rodando em `http://localhost:5173`
 * Algumas funcionalidades dependem de autenticação
